@@ -1,0 +1,221 @@
+=== System Audio Transcription ===
+Started: 2026-03-16 10:50:59
+Engine: moonshine | Language: en
+==================================================
+
+[00:00:23] Okay.
+[00:00:26] So
+[00:00:29] Where we will keep this data actually
+[00:00:47] And this is an ID in PID.
+[00:00:49] Love.
+[00:00:50] Yeah.
+[00:00:53] Okay i will create the table
+[00:01:17] I will discuss when we
+[00:01:21] Let us see the empty i mean just one issue
+[00:01:23] I will discuss it in the end.
+[00:02:02] We gave one upload api already right
+[00:02:26] So, CMS only will be shown in the other plane.
+[00:02:41] Okay can you give me the real request response mapping how we will show this for this one
+[00:02:48] Upload uh yeah yeah
+[00:02:56] yeah.
+[00:03:01] yeah yeah.
+[00:03:05] Type is not category
+[00:03:19] Yes yes but we gave already now on api like a upload download that also they can use now
+[00:03:21] Okay.
+[00:03:27] Common open
+[00:03:32] Okay
+[00:03:45] This is the asset type stable is there no there will be no indicator will be there you just need to
+[00:03:48] Just citizen in
+[00:03:48] In the table
+[00:04:11] So the type you will tell me right which type we are going to use
+[00:04:49] Then just tell me like what will be the filter here in that that where that value will come actually the category they will enter it or
+[00:04:50] How it will be
+[00:04:54] There is an R-Guiding or something.
+[00:04:59] We will call it target
+[00:05:09] Okay i mean the the filter name basically all documents it's something we need to pass in there right
+[00:05:11] while uploading
+[00:05:12] Category
+[00:05:22] It's not where that detail comes, basically, I'm saying that. I mean...
+[00:05:24] The category data
+[00:05:24] Oh yeah.
+[00:05:36] Maybe for now i will create one table
+[00:05:44] I will just load some data in that like test or something you can just tell me the actual categories later but we can map it to the actual category
+[00:05:52] So based on that category they should be able to retrieve the date right i mean
+[00:05:55] Okay.
+[00:05:59] This is a workbox red, this is a big red background
+[00:06:30] This is a domestic event.
+[00:06:46] about about me it will be just an API you will get create I mean date read I mean I mean
+[00:06:50] It's apm screen also we need but i think we need an insane
+[00:06:51] Only a day.
+[00:06:54] So 40 days will be there right? Different depends on that
+[00:06:56] Yeah.
+[00:07:08] Then we will give you apis but
+[00:07:15] inside there.
+[00:07:17] Slacker and uh
+[00:07:18] Or books
+[00:07:21] Orgdogs
+[00:07:28] Okay.
+[00:07:40] One more thing is spending.
+[00:07:42] After that
+[00:07:46] Fifth point is that dashboard versions
+[00:07:51] Lutton okay
+[00:08:00] Dashboard
+[00:08:10] Okay.
+[00:08:11] That's true.
+[00:08:12] Oh.
+[00:08:23] Basically, the process is simply to improve the duration.
+[00:16:19] They are on a sign but they really don't know what to do.
+[00:16:37] Rei team is actually the go to the like if it is a base report then it will be done by the NMFC scheme I think
+[00:16:40] It's not difficult because we have a team.
+[00:16:58] Yeah, let me know. Of course, Mary.
+[00:16:59] I might eat some.
+[00:17:32] Is it epic?
+[00:17:34] Is it open already? No, it's not.
+[00:17:37] Open one we directly log in from the
+[00:17:38] And dot enter to
+[00:17:43] Okay.
+[00:17:59] Well, I mean...
+[00:18:03] Direct list of the tv i can log it i mean there's no
+[00:18:05] Put that into provide image and then
+[00:18:16] If you will be asking, we can assign it to the skew or keep it as a skew.
+[00:18:38] It's saddened.
+[00:18:40] Sir, we can pass with the cubby.
+[00:18:52] Yeah, yeah, she will log it actually because we are not vlogging to support her.
+[00:18:59] Yeah, yeah.
+[00:18:59] So I have
+[00:19:01] I think it's, uh...
+[00:19:06] One of them is where it's not happening in our site.
+[00:19:07] I don't know.
+[00:19:09] The other one
+[00:19:10] I think.
+[00:19:18] So this is a story not using and this transaction not active so the thing is that
+[00:19:21] The transaction was 1 to the
+[00:19:29] You know and are they domestic under shooting process they are running that i say Russian lootings is bad but it is
+[00:19:35] It is not taking that missing like 4-8 signal massages
+[00:19:38] It's not lagging. I saw there the...
+[00:19:41] There is a bad effect on it, that is correct.
+[00:19:47] To identify this, in that, Bahararam is...
+[00:19:48] So that's the end.
+[00:19:54] This side works as one, I will first, I will update first of all.
+[00:19:59] But the other room, I got
+[00:20:03] Unable to ignite and going not invoked
+[00:20:07] So this one basically what a stomach is doing is this around the
+[00:20:09] That's good.
+[00:20:12] I will show you the test case
+[00:20:13] Um,
+[00:20:15] What are saying is
+[00:20:20] When they are trying to they select like
+[00:20:23] The part with the first type as well
+[00:20:25] And uh
+[00:20:26] This is the
+[00:20:30] Document they are 16 67
+[00:20:33] And for that we will document this hidden item
+[00:20:37] The item in a process
+[00:20:43] So after that they go into the become supplies in the good brew of floors
+[00:20:47] After good entry option, click on the edit option
+[00:20:52] And we have seen and then click ok button when you click on button
+[00:20:54] They are getting better
+[00:20:58] I think they're getting shot or not.
+[00:21:04] Cannot go java lang that dp is your dot value because the value of
+[00:21:08] This particular get aside is not
+[00:21:11] It is particular
+[00:21:17] It is not
+[00:21:19] Yeah, it is enough.
+[00:21:24] It's not actually in our society, it's not in our society.
+[00:21:27] Multiply css is in our case so
+[00:21:32] Now it's a choose which we have found the point we don't type
+[00:21:34] That issue
+[00:21:42] Happy in our side i did with all different work them options like parvats and tamil and then
+[00:21:46] Some guy come brood
+[00:21:51] It's not happy for us we are not able to we are getting a error here
+[00:21:57] This is an extra level i think someone should also consider getting it
+[00:21:59] No, I don't know.
+[00:22:08] The customers here are getting upset. Look at the worksheet. There is a trying out button. Let me show you the food I have.
+[00:22:13] So, I have to go
+[00:22:48] You can actually be area. Support is a rough saying, that's the thing.
+[00:22:50] It's not living in the...
+[00:22:53] But customers are getting particular data
+[00:22:54] Now, the goal of the entire team is to win.
+[00:23:02] Identifies that there is a wunder
+[00:23:04] There it is.
+[00:23:12] Hey, don't speak enough.
+[00:23:19] They are on version 2602. We, I told any environment I have.
+[00:23:21] So this is 0.1
+[00:23:23] This is one room
+[00:23:28] I don't know whether to sing only on 102.
+[00:23:32] Again, my friend, please.
+[00:23:34] Atlas.
+[00:23:46] Dave natives is right again but Dave natives
+[00:23:48] Could we have anything at all?
+[00:23:49] Bye.
+[00:23:56] It is actually on login site is asking in some site the method of the link
+[00:24:00] Oh, it's broken.
+[00:24:05] I don't know why it's in
+[00:24:06] They are good.
+[00:24:11] This has a lid on it, the one
+[00:24:13] Not sure, still not that bad to me
+[00:24:15] But
+[00:24:17] It'd be...
+[00:24:19] I'll kill you.
+[00:24:24] It's been a good afternoon.
+[00:25:14] 29 Jan
+[00:25:22] It's 108, I think it is, you know. It's
+[00:25:25] 101 is there
+[00:25:33] 102 but we get it in 110
+[00:25:36] Who's it on?
+[00:25:40] So, what you do on your setting, you do on your setting.
+[00:25:42] So what also it is working
+[00:25:46] 2001 it is a matter
+[00:25:55] Press comma is 10
+[00:26:13] Traditional
+[00:26:21] You can get to upgrade it
+[00:26:26] See you, man.
+[00:26:37] So that means this is not a balanced proportion. But we don't have any mental
+[00:26:45] Ah, what I did was...
+[00:26:48] Very convenient
+[00:26:56] It shows one one actually
+[00:26:58] E.
+[00:27:15] Because in some other disciplines, there's no need.
+[00:27:19] They have to
+[00:27:23] If you can track it, it's 2018.
+[00:27:25] Rest Hardware
+[00:27:38] Can you give me the number in class?
+[00:28:21] I can defend the team.
+[00:28:22] Just told to
+[00:28:29] Back then when the dot for Hong Kong national so what all this is
+[00:28:36] Look at this one, it's a...
+[00:28:37] Need to
+[00:28:42] I like fishing.
+[00:28:44] Let's take a book.
+[00:29:04] She's buried in the tutter. She's getting an error
+[00:29:06] 11 into
+[00:29:08] You will create the
+[00:29:11] Supply it
+[00:29:16] So why are spanked they are getting
+[00:29:22] Tfav, we have date at Gs, aura, iqaloo, mart, long date
+[00:29:25] This is tidy
+[00:29:28] So that is kept following
+[00:29:30] Oh.
+[00:29:43] So what we found out is basically what happened to the food. Basically we'll wait for the food to grow still. Something called
+[00:29:45] I'll use is
+[00:29:49] They have that's what they
+[00:29:49] Thank you.
+[00:29:50] No
+[00:29:53] So,
+[00:29:55] Just like that so
+[00:30:00] And we will set up and we will set up our photobat.
+[00:30:04] Okay.
+[00:30:13] Yeah.
+[00:30:14] Yeah.
+[00:30:27] Yeah that's why i prepared it also so okay like to give them this
+[00:30:34] Because the day might or something lower in valley
+[00:30:36] Stay driven.
+[00:30:46] Yeah, for the century.
+[00:30:50] Basically, in them, it's...
+[00:30:51] Oh, sure.
+[00:30:58] Thank you.
+[00:55:36] I don't want to
+
+==================================================
+Ended: 2026-03-16 11:49:05
+Total duration: 00:58:06

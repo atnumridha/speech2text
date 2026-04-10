@@ -1,0 +1,164 @@
+=== System Audio Transcription ===
+Started: 2026-03-13 09:29:01
+Engine: moonshine | Language: en
+==================================================
+
+[00:00:06] Is that treatment also existing?
+[00:00:06] But...
+[00:00:07] So
+[00:00:16] Basically they will apply for the labeling type is one or two or three so there are multiple types are there like maybe it's about from home or else it can value
+[00:00:25] Okay or casual view or daily photo delivery so the live types actually we will we will receive from the another editor to fetch the live types what are the different types
+[00:00:36] For you actually you just consider these are the parameters and these parameters you need to obtain map to our url configuration
+[00:00:38] operation and it is in two year peak.
+[00:00:42] So that means we will call trp method by passing all the parameters that's it
+[00:00:43] Okay.
+[00:00:49] So we need to build a certain framework
+[00:00:52] To insert that to call the procedure
+[00:00:59] By passing water inputs you are coming now so all these parameters you just pass to the as input parameters to the
+[00:01:10] That's it okay for me it's just like whatever i'm getting i will just pass it to the procedure but that that would those values i don't need to worry right those values will be anyway coming from the app side okay
+[00:01:21] Correct the wireless window but you know to violate this random and then the input parameter then we have to use any explanation there so any social characters and those kind of violations
+[00:01:28] Yes, yes. But other than the first couple, it's a complete 2-8. It should not be any extreme or anything like that.
+[00:01:36] Not really type believe it is 1 or 2 or 3 or 4 what are the it's kind of new equipment so you know at this time
+[00:01:39] Of course it's coming the same vulnerable but it's a
+[00:01:43] Type "SARL" one or two or three kind of thing actually
+[00:01:48] I'm assuming maybe how the link has defined the air terminal so maybe
+[00:01:50] I'll be your help on your so
+[00:01:51] So, but the leave types are
+[00:01:53] Uh fixed it
+[00:02:02] I mean maybe you need to weaken value type otherwise we can do one kind of violation so the lead types whatever we're getting from the rebyst
+[00:02:07] It is the right way to do something from a bursariness so that by this deals
+[00:02:19] Uh this fitness is there in the virus so we can define something that's 124 what is my name so we'll just violate or cut out the incoming escape then the global
+[00:02:20] globally, they're not.
+[00:02:25] Okay understood yeah and from the two days daily the leaves
+[00:02:31] Supposedly feature data on RedNode, Google, those kind of things.
+[00:02:43] And the violation reason it is a string i mean you can just consider string or input matching characters or if i am dead or fallen you can fix it not file code
+[00:02:43] Thank you.
+[00:02:48] So you notify us at framework yeah notify to google for editing
+[00:03:01] And i decided so this is my sba i am ready for me okay attachment tool basically it's a blob or uh
+[00:03:07] So now we have upload 5 bjh, this is 1 mh, 5 load
+[00:03:17] So we need to do one kind of fill uploader. So after a touch look, there is a, you will need the reference, I mean, there is a file, the reference, and references they will pass to here.
+[00:03:26] Okay so they just pass that is right i mean not the actual part of the text yeah
+[00:03:30] So let's see something in bit one framework
+[00:03:43] Similar to how we are fitting for a we are going to install so and from the processor to normally we will have that stress and uh normally message there are three parameters are
+[00:03:54] We can consider the status and the message. Yes. Yes. So, we can consider the status and the message. Yes. So, we can consider the status and the message. Yes.
+[00:04:00] It means whether it is a full set or not. So, on the straight up you can give the output.
+[00:04:04] This one's a apa
+[00:04:17] After all it does success in the status okay is the give us the is uh here pt no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no
+[00:04:21] It's for information. So now it might be some further like from this game.
+[00:04:26] So we might go on the war i could so down
+[00:04:27] Okay.
+[00:04:32] Creating a person i think actually already ignoring
+[00:04:40] Okay and we can go through because you can see all users are different they created so it was
+[00:04:53] So taking this i think we can continue to develop more we have not know the tables and all right yeah that is my heart knows that's okay but that we
+[00:04:58] As you can do exercise, actually, study a database and you can go through it.
+[00:05:02] You must now be so good that you just let me
+[00:05:08] The year is from there actually 10th grade we have required
+[00:05:11] And to validate whether this question is recorded or not.
+[00:05:16] Just i mean something something we need to do okay
+[00:05:30] Like you would expect say we'll be doing like inserting existing tape or it will be like a newborn they will get a stain on the body yeah already has a type of movement but where actually will be the
+[00:05:32] So it will be stored above, but the...
+[00:05:35] I will then select
+[00:05:38] Good, thanks.
+[00:05:45] Do you request a permissible disapproval? It might be here.
+[00:05:48] And my text is information
+[00:06:02] Because so many cars so many cars actually
+[00:06:03] That's the findings.
+[00:06:18] You know i mean i'm hearing that table identification is very little here so many users so it's not maybe sometimes uh identity tables yeah once you'll find the table submission
+[00:06:32] Just if you can write it, it's not a date. I think it will be a second. Also, someone has to confirm it. Even if you identify someone, confirm it. They decide that the correct table name. Otherwise, it's not a date.
+[00:06:37] So we might be you know putting a wrong deal in there and they will come playing that
+[00:06:48] Just to yeah, and then if it does a valid only yeah, because
+[00:06:50] Yes true actually
+[00:07:08] Finally i mean in prison comes the same but hopefully they have supported me on a lot of things i was in just a week already from my instability from our school
+[00:07:16] I was calling one by Pat Pankal, the principal. So, that framework we can build. Yeah.
+[00:07:22] And the one i am expecting and another method is this is the use
+[00:07:33] Even sub key mq right only right no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no
+[00:07:36] Yes, this one. You will fall asleep.
+[00:07:44] So what do we see categories event categories
+[00:07:45] And
+[00:07:46] eBay
+[00:07:49] Event is a 10th property there
+[00:07:54] So this is also prepared by the actual events
+[00:07:57] You can see it
+[00:08:00] Okay
+[00:08:03] It will always be on top
+[00:08:05] Dude.
+[00:08:08] Mention love.
+[00:08:14] I'll leave the payload there inside you know but the threads are
+[00:08:16] And this will do it
+[00:08:26] But then it's a into the process in the information is from the people you know it like did played that part
+[00:08:33] No they are not connected so the app integration is create the send and shape app okay okay
+[00:08:38] The area is not the top of the mountain.
+[00:08:41] I'm just gonna look at the loop
+[00:08:46] Otherwise if they placed valid and confirmed yes yes
+[00:08:52] And that is complete iq dating to amq so how i'm valid is
+[00:08:55] Yeah.
+[00:09:00] One minute so you cannot
+[00:09:06] The data appears a good thing also there actually
+[00:09:09] Uh
+[00:09:12] Select a script
+[00:09:18] Automatically do to automatically to light of the input panel
+[00:09:23] We just need a 15 to 20
+[00:09:37] To identify you can check parameter load this automatically change and then you can uninstall this super super right so
+[00:09:43] 10 plus. Then PLC goes empty comment. Ha, it went blank.
+[00:09:51] I've done your thing from okay let's get it in it
+[00:09:55] You can see one table
+[00:10:02] Okay so here
+[00:10:16] From the insert that i only do you can do it from here only from here insert but like you run the insert
+[00:10:23] This is all but that will be an opinion not only
+[00:10:28] A direct code is a delay editing thing you can do
+[00:10:43] So i inserted i inserted 40. connectivity will do that
+[00:11:04] Yeah so what is actually when i'm creating a neural company or any issues anything so so this is okay so first you need to do other correct we need to do one type
+[00:11:15] One time we just installed insert details for our profile api and we have to
+[00:11:20] So once you select from here you will use that yeah
+[00:11:26] We will add that one so once to show you here the employee
+[00:11:34] Now in the parameter click on loads and then that's it
+[00:11:38] No need of it. Load is loaded.
+[00:11:48] Okay, I mean, I want to basically buy the good to load that
+[00:11:52] I need the parameter
+[00:11:58] And then that's called live self yeah so this is
+[00:12:10] Oh we need to get the switch back otherwise the domain automatically is an actual when we drop down
+[00:12:17] I think it's a bit on the other way, sorry. Yeah, I think so.
+[00:12:20] Okay, they're out.
+[00:12:21] on your edge.
+[00:12:28] Okay yeah so this is i'm going to show you
+[00:12:31] Select on char
+[00:12:35] Punch it ups
+[00:12:43] Promotion this this table right this
+[00:12:47] Here
+[00:13:02] Account here and you know the set it uses so this last yesterday others were he was not there failed to queue not there
+[00:13:05] It was not there now
+[00:13:15] Yes, Q2 only. Okay. Hello, I am Q.
+[00:13:36] So it means it is but for consumer so not uh and you will know it because of that yes also we will be getting in a one more table we created
+[00:13:50] Some from moma said listing might be happen today some from the plane yes i told him it's a tribute it's okay to deploy it at the base
+[00:14:09] My best practice was given. I told him yesterday also sometime that time. So after
+[00:14:25] So after this, filler should come because it is not less. This is not less. Sys case over promotion, promotion, access field.
+[00:14:35] But i see what message well that's then in the cube basically correcting track of field
+[00:14:51] I mean just complete or maybe you can say this in the case of the calibration status instead of the push not only the status filter
+[00:15:00] 1000 for another script coming from push
+[00:15:04] Basically
+[00:15:13] This is another screen that we are showing you see another tabular the output will
+[00:15:20] We are not telling
+[00:15:43] Okay oh okay don't defy this one so uh we can show promotion table of promotion so here if you see the in the field it said field uh
+[00:15:48] So that's a pop-up thing. I'm going to try to pop it up. Yeah, okay.
+[00:15:54] And do that you know four is we don't need this
+[00:16:03] So, in the end, the question of question 1 is there a tool?
+[00:16:11] Notifications are tab to remove the details of this file
+[00:16:28] Have you said like rename that and uh
+[00:16:33] So
+[00:16:38] Under the resistance
+[00:17:02] The second thing is okay so rename to registration
+[00:17:02] you
+[00:17:24] We don't have a select January
+[00:17:25] Then
+[00:17:33] 55 you can see that's all right
+[00:17:36] 150
+[00:17:39] Okay.
+[00:18:01] If this is said then something is open. There is open points. I just have will be open but that is like a
+[00:18:05] Yeah, the minute. Yeah.
+[00:18:12] I'm going to play the event although
+[00:18:18] This is famous basically
+[00:18:21] Okay okay
+
+==================================================
+Ended: 2026-03-13 09:47:32
+Total duration: 00:18:31
